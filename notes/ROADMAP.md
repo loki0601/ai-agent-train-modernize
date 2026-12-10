@@ -121,5 +121,5 @@
 | Stage 3 (기준선 테스트·매핑) | `d6d69bc` (`baseline-modernize`) | PASS | `.venv` 17/17 `OK`, `check_mapping.py` 0 오류 | 테스트 및 `tests/expected/` 동결 완료 |
 | Stage 4 (갭 분석·로드맵) | `31c10aa` | PASS | `notes/gap.md`, `notes/ROADMAP.md` 작성 완료 | 완료 |
 | Phase A (런타임·코드 업그레이드) | `eaca0cd` | PASS | `.venv312` (Python 3.12.16 / Django 6.0.11 / Wagtail 8.1.1), `manage.py check` 0 issues, `check_mapping.py --diff baseline-modernize` 0 오류 | 완료 |
-| Phase B (픽스처·DB·전체 회귀) | _(커밋 예정)_ | PASS | `makemigrations --check --dry-run` (`No changes detected`), `migrate` + `update_index` (72 objects), 실 DB `Page=31`/`Image=37`·10개 URL 200(`/api/v2/pages/` 8800B 30건, `/api/v2/images/` 6805B 37건), `.venv312 manage.py test tests` **17/17 OK (3.615s)** | `tests/` diff 0줄 확인; Phase C 진행 예정 |
-| Phase C (리포트·검수·Push) | _(미실행)_ | PENDING | `check_mapping.py` 0 오류, `tests/` diff 0줄, 보안 검수 예정 | — |
+| Phase B (픽스처·DB·전체 회귀) | `f6aaaf0` | PASS | `makemigrations --check --dry-run` (`No changes detected`), `migrate` + `update_index` (72 objects), 실 DB `Page=31`/`Image=37`·10개 URL 200(`/api/v2/pages/` 8800B 30건, `/api/v2/images/` 6805B 37건), `.venv312 manage.py test tests` **17/17 OK (3.615s)** | 완료 |
+| Phase C (리포트·검수·Push) | _(커밋 예정)_ | PASS | `notes/decisions.md`·`notes/report.md` 완성, `check_mapping.py` 0 오류(`9 features, 17 tests`), `manage.py check` 0 issues, `git diff baseline-modernize -- tests/` 0줄, 보안·위생 검수 완료 | 모든 완료 기준 충족 |
