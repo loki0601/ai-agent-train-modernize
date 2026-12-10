@@ -1,0 +1,77 @@
+{
+  "db_counts": {
+    "total_pages": 31,
+    "live_pages_excluding_root": 30,
+    "total_images": 37,
+    "blog_pages": 6,
+    "bread_pages": 11,
+    "location_pages": 6
+  },
+  "blog": {
+    "ordered_titles": [
+      "The Great Icelandic Baking Show",
+      "Desserts with Benefits",
+      "Bread and Circuses",
+      "The Joy of (Baking) Soda",
+      "The Greatest Thing Since Sliced Bread",
+      "Tracking Wild Yeast"
+    ],
+    "yeast_tag_titles": [
+      "Bread and Circuses",
+      "The Joy of (Baking) Soda",
+      "Tracking Wild Yeast"
+    ]
+  },
+  "bread_sample": {
+    "url": "/breads/anadama-bread/",
+    "title": "Anadama",
+    "origin": "United States (New England)",
+    "bread_type": "Yeast bread"
+  },
+  "location_sample": {
+    "url": "/locations/new-york/",
+    "title": "Hof",
+    "address_first_line": "Hof 2,"
+  },
+  "form_purpose_choices": [
+    "Comment, Question, Feedback"
+  ],
+  "api_v2": {
+    "pages": {
+      "total_count": 30,
+      "meta_keys": [
+        "total_count"
+      ],
+      "item_keys": [
+        "id",
+        "meta",
+        "title"
+      ],
+      "first_five_titles": [
+        "Welcome to the Wagtail Bakery!",
+        "Breads",
+        "Anadama",
+        "Anpan",
+        "Appam"
+      ]
+    },
+    "images": {
+      "total_count": 37,
+      "meta_keys": [
+        "total_count"
+      ],
+      "item_keys": [
+        "id",
+        "meta",
+        "title"
+      ],
+      "first_five_titles": [
+        "Roberta Johnson",
+        "Breads 1",
+        "Breads 2",
+        "Breads 3",
+        "Breads 4"
+      ]
+    }
+  }
+}

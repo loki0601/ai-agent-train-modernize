@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "features": [
+    {
+      "id": "F-NAV-001",
+      "name": "홈 화면 및 상단 내비게이션 / 모바일 메뉴 토글",
+      "sources": [
+        "bakerydemo/base/models.py",
+        "bakerydemo/base/templatetags/navigation_tags.py",
+        "bakerydemo/templates/base.html",
+        "bakerydemo/templates/includes/header.html",
+        "bakerydemo/templates/includes/footer.html",
+        "bakerydemo/templates/base/home_page.html"
+      ],
+      "tests": [
+        {
+          "id": "T-NAV-001-FUNC-001",
+          "target": "tests.test_modernize_features.NavigationFeatureTests.test_home_navigation_and_mobile_toggle"
+        },
+        {
+          "id": "T-NAV-001-REG-001",
+          "target": "tests.test_modernize_features.NavigationFeatureTests.test_navigation_breadcrumbs_and_not_found_boundary"
+        }
+      ]
+    },
+    {
+      "id": "F-BLOG-001",
+      "name": "블로그 목록 정렬 순서 및 태그 필터링",
+      "sources": [
+        "bakerydemo/blog/models.py",
+        "bakerydemo/templates/blog/blog_index_page.html",
+        "bakerydemo/templates/blog/blog_page.html"
+      ],
+      "tests": [
+        {
+          "id": "T-BLOG-001-FUNC-001",
+          "target": "tests.test_modernize_features.BlogFeatureTests.test_blog_index_ordering_by_date_published_desc"
+        },
+        {
+          "id": "T-BLOG-001-REG-001",
+          "target": "tests.test_modernize_features.BlogFeatureTests.test_blog_tag_filtering_and_unknown_tag_redirect"
+        }
+      ]
+    },
+    {
+      "id": "F-BREAD-001",
+      "name": "빵 목록 및 상세의 원산지·종류 표시",
+      "sources": [
+        "bakerydemo/breads/models.py",
+        "bakerydemo/templates/breads/breads_index_page.html",
+        "bakerydemo/templates/breads/bread_page.html"
+      ],
+      "tests": [
+        {
+          "id": "T-BREAD-001-FUNC-001",
+          "target": "tests.test_modernize_features.BreadFeatureTests.test_bread_index_and_detail_origin_and_type"
+        },
+        {
+          "id": "T-BREAD-001-REG-001",
+          "target": "tests.test_modernize_features.BreadFeatureTests.test_bread_pagination_and_missing_slug_boundaries"
+        }
+      ]
+    },
+    {
+      "id": "F-LOC-001",
+      "name": "매장 목록 및 상세의 영업시간·영업 상태 문구",
+      "sources": [
+        "bakerydemo/locations/models.py",
+        "bakerydemo/locations/choices.py",
+        "bakerydemo/templates/locations/locations_index_page.html",
+        "bakerydemo/templates/locations/location_page.html"
+      ],
+      "tests": [
+        {
+          "id": "T-LOC-001-FUNC-001",
+          "target": "tests.test_modernize_features.LocationFeatureTests.test_locations_index_and_detail_operating_hours"
+        },
+        {
+          "id": "T-LOC-001-REG-001",
+          "target": "tests.test_modernize_features.LocationFeatureTests.test_location_open_closed_status_and_missing_store"
+        }
+      ]
+    },
+    {
+      "id": "F-PAGE-001",
+      "name": "갤러리 및 소개 페이지 표시",
+      "sources": [
+        "bakerydemo/base/models.py",
+        "bakerydemo/base/blocks.py",
+        "bakerydemo/base/templatetags/gallery_tags.py",
+        "bakerydemo/templates/base/gallery_page.html",
+        "bakerydemo/templates/base/standard_page.html",
+        "bakerydemo/templates/tags/gallery.html"
+      ],
+      "tests": [
+        {
+          "id": "T-PAGE-001-FUNC-001",
+          "target": "tests.test_modernize_features.StandardAndGalleryPageFeatureTests.test_gallery_and_about_pages_render"
+        },
+        {
+          "id": "T-PAGE-001-REG-001",
+          "target": "tests.test_modernize_features.StandardAndGalleryPageFeatureTests.test_gallery_empty_and_null_collection_boundaries"
+        }
+      ]
+    },
+    {
+      "id": "F-SEARCH-001",
+      "name": "통합 검색 — 글·빵·매장 검색 및 빈 검색어 처리",
+      "sources": [
+        "bakerydemo/search/views.py",
+        "bakerydemo/urls.py",
+        "bakerydemo/templates/search/search_results.html",
+        "bakerydemo/templates/search/search_box.html"
+      ],
+      "tests": [
+        {
+          "id": "T-SEARCH-001-FUNC-001",
+          "target": "tests.test_modernize_features.SearchFeatureTests.test_search_normal_empty_and_nonexistent_queries"
+        },
+        {
+          "id": "T-SEARCH-001-INT-001",
+          "target": "tests.test_modernize_features.SearchFeatureTests.test_search_pagination_boundaries_and_cross_domain_hits"
+        }
+      ]
+    },
+    {
+      "id": "F-FORM-001",
+      "name": "문의 폼 조회·제출·유효성 검증 및 감사 화면",
+      "sources": [
+        "bakerydemo/base/models.py",
+        "bakerydemo/templates/base/form_page.html",
+        "bakerydemo/templates/base/form_page_landing.html"
+      ],
+      "tests": [
+        {
+          "id": "T-FORM-001-FUNC-001",
+          "target": "tests.test_modernize_features.ContactFormFeatureTests.test_contact_form_get_renders_required_fields"
+        },
+        {
+          "id": "T-FORM-001-INT-001",
+          "target": "tests.test_modernize_features.ContactFormFeatureTests.test_contact_form_submission_and_validation_boundaries"
+        }
+      ]
+    },
+    {
+      "id": "F-API-001",
+      "name": "외부 연동 API v2 /api/v2/pages/ 및 /api/v2/images/ 스키마·건수",
+      "sources": [
+        "bakerydemo/api.py",
+        "bakerydemo/urls.py"
+      ],
+      "tests": [
+        {
+          "id": "T-API-001-INT-001",
+          "target": "tests.test_modernize_features.ApiV2FeatureTests.test_api_v2_pages_and_images_schema_and_counts"
+        },
+        {
+          "id": "T-API-001-REG-001",
+          "target": "tests.test_modernize_features.ApiV2FeatureTests.test_api_v2_pagination_and_not_found_boundaries"
+        }
+      ]
+    },
+    {
+      "id": "F-DATA-001",
+      "name": "DB 데이터 정합성 — 페이지 31건 · 이미지 37건 보존",
+      "sources": [
+        "bakerydemo/base/management/commands/load_initial_data.py",
+        "bakerydemo/base/fixtures/bakerydemo.json",
+        "bakerydemo/base/models.py",
+        "bakerydemo/blog/models.py",
+        "bakerydemo/breads/models.py",
+        "bakerydemo/locations/models.py"
+      ],
+      "tests": [
+        {
+          "id": "T-DATA-001-REG-001",
+          "target": "tests.test_modernize_features.DataIntegrityFeatureTests.test_db_counts_and_site_root_integrity"
+        }
+      ]
+    }
+  ]
+}
