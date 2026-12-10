@@ -119,7 +119,7 @@
 | Stage 1 (하네스·규약) | `2057101` | PASS | `.venv` 프로브 10개 URL 200, DB 31/37, `settings.local.json` 유효 | 완료 |
 | Stage 2 (체크리스트·표준) | `08bef79` | PASS | 9개 Feature ID, 17개 Test ID 설계 완료 | 완료 |
 | Stage 3 (기준선 테스트·매핑) | `d6d69bc` (`baseline-modernize`) | PASS | `.venv` 17/17 `OK`, `check_mapping.py` 0 오류 | 테스트 및 `tests/expected/` 동결 완료 |
-| Stage 4 (갭 분석·로드맵) | _(커밋 예정)_ | IN_PROGRESS | `notes/gap.md`, `notes/ROADMAP.md` 작성 | 리뷰 대기 |
-| Phase A (런타임·코드 업그레이드) | _(미실행)_ | PENDING | `.venv312 manage.py check` 0 오류 예정 | — |
+| Stage 4 (갭 분석·로드맵) | `31c10aa` | PASS | `notes/gap.md`, `notes/ROADMAP.md` 작성 완료 | 완료 |
+| Phase A (런타임·코드 업그레이드) | _(커밋 예정)_ | PASS | `.venv312` (Python 3.12.16 / Django 6.0.11 / Wagtail 8.1.1), `manage.py check` 0 issues, `check_mapping.py --diff baseline-modernize` 0 오류 (`MODE: FULL_REGRESSION`) | `tests/`, `bakerydemo.json`, `bakerydemodb` 미수정 확인; Phase B 진행 예정 |
 | Phase B (픽스처·DB·전체 회귀) | _(미실행)_ | PENDING | `.venv312 manage.py test tests` 17/17 `OK` 및 DB 31/37 예정 | — |
 | Phase C (리포트·검수·Push) | _(미실행)_ | PENDING | `check_mapping.py` 0 오류, `tests/` diff 0줄, 보안 검수 예정 | — |
