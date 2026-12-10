@@ -9,18 +9,14 @@
   - 기존 SQLite DB(`bakerydemodb`) 데이터 무결성(**총 31개 페이지**, **37개 이미지**)
 
 ## 2. 런타임 및 실행 명령 규칙
-- **원본 기준선 환경 (읽기 전용, 수정 금지)**: `.venv/bin/python`
-  - 패키지 추가·업그레이드·삭제 금지. 원본 동작 확인 및 기준선 테스트/스냅샷 생성 용도로만 사용한다.
-  - 점검 예시:
-    - `.venv/bin/python manage.py check`
-    - `.venv/bin/python manage.py test`
-- **현대화 타깃 환경**: `.venv312/bin/python`
-  - 로컬 도구 체인 `../.tools/python/cpython-3.12.16-*` 인터프리터로 생성한다.
-  - 업그레이드 및 최종 검증은 `.venv312/bin/python`에서 수행한다.
-  - 점검 예시:
+- **기본(타깃) 현대화 환경**: `.venv312/bin/python` (Python 3.12.16 / Django 6.0 / Wagtail 8.1)
+  - 로컬 도구 체인 `../.tools/python/cpython-3.12.16-*` 인터프리터로 생성되었다.
+  - 모든 기본 점검·테스트·매핑 검증은 `.venv312/bin/python`으로 실행한다:
     - `.venv312/bin/python manage.py check`
-    - `.venv312/bin/python manage.py test`
+    - `.venv312/bin/python manage.py test tests --verbosity=2`
     - `.venv312/bin/python harness/check_mapping.py`
+- **원본 기준선 환경 (읽기 전용, 수정 금지)**: `.venv/bin/python` (Python 3.10.22 / Django 4.0.10 / Wagtail 2.16.3)
+  - 패키지 추가·업그레이드·삭제 금지. 원본 기준선 대조 용도로만 보존한다.
 
 ## 3. 프로젝트 공통 규약 (Project Common Conventions)
 
